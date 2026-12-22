@@ -18,15 +18,15 @@ La bibliothèque propose aussi des évènements tout au long de l'année. Voici 
 
 ### Evènements à venir:
 
-- 1er Décembre: 15h à 16h30: Et si on relisait nos classiques? "Femmes écrivaines britanniques d'hier et d'aujourd'hui" Conférence donnée par Claire Bazin, professeur émérite des universités. Entrée libre
-- 8 Décembre: 15h à 17h: Cercle de lecture, "Biographies" pour abonnés
-- 9 Décembre: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
 - 9 Janvier: 17h30 à 18h30: Lecture de poèmes, "Le voyage en poésies"
+- 12 Janvier: 15h à 16h: Et si on relisait les classiques, "L'étrange cas du Dr Jekyll et M. Hyde" de Robert Louis Stevenson, par Claire Bazin, professeur émérite des universités. Entrée libre
 - 13 Janvier: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
 - 16 Janvier: 15h30 à 17h30: Café littéraire: 6 coups de cœur choisis par nos lecteurs et/ou bibliothécaires
 - 20 Janvier: 17h30 à 18h30: "la nuit de la lecture" par l'Association "La saveur des mots". Lecture de "Kant" de Jon Fosse, et de "La folle journée du professeur Kant"  pour enfants et adultes
 - 21 Janvier: 15h à 16h: Carré de lecture, "Onitsha" de Le Clézio
+- 26 Janvier: 15h à 16h: Et si on relisait les classiques, "La princesse de Clèves" de Madame de La Fayette, par Joël Dubloscard
 - 27 Janvier: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
+  
 
  
   ### Evènements passés:
@@ -39,7 +39,9 @@ La bibliothèque propose aussi des évènements tout au long de l'année. Voici 
 - 18 Novembre: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
 - 20 Novembre: 15h à 16h30: La dictée ludique, entrée libre
 - 25 Novembre: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
-  
+- 1er Décembre: 15h à 16h30: Et si on relisait nos classiques? "Femmes écrivaines britanniques d'hier et d'aujourd'hui" Conférence donnée par Claire Bazin, professeur émérite des universités. Entrée libre
+- 8 Décembre: 15h à 17h: Cercle de lecture, "Biographies" pour abonnés
+- 9 Décembre: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
 ## Nos permanences
 
 ⚠️ Nouvelle permanence à partir de Septembre 2025: le mercredi de 17h à 18h00
