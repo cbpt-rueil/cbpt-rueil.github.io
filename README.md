@@ -26,6 +26,7 @@ La bibliothèque propose aussi des évènements tout au long de l'année. Voici 
 - 21 Janvier: 15h à 16h: Carré de lecture, "Onitsha" de Le Clézio
 - 26 Janvier: 15h à 16h: Et si on relisait les classiques, "La princesse de Clèves" de Madame de La Fayette, par Joël Dubloscard
 - 27 Janvier: 16h à 16h30: L'heure du conte, de 3 à 6 ans et de 16h30 à 17h: de 7 à 12 ans
+- 29 Janvier: 15h à 16h30: la dictée ludique, entrée libre
   
 
  
