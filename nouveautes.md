@@ -1,41 +1,45 @@
-# Les nouveautés du mois: Novembre 2026
+# Les nouveautés du mois: Décembre 2026
+
 ## ROMANS
 
-- BONNOT Xavier-Marie, Le diable rit avec nous
-- BOUM Hemley, Nos vies sauvages
-- DESERABLE F.-H. Le, Palais
-- DEVILLERS Sonia, Le fabuleux piano
-- GLATT Gérard, La compagnie des mouches
-- GLATT Gérard, Juste avant l'espérance
-- GODARD Anne, Nous aussi
-- HAENEL Yannick, La solitude des professeurs est infinie
-- HASSAINE Lilia, JE
-- IAKHINA Gouzel, Eisen
-- JAENADA Philippe, L'inconnue du quai de Javel
-- KASISCHKE Laura, Baignade surveillée
-- NOTHOMB Amélie, L'adolescence du perroquet
-- ORELIEN Thélyson, C'était ça ou mourir
-- PANASSENKO Polina, A voix haute
-- PASCAL Camille, Le bal des foudroyés
-- PICHAT Bérénice, Un marché noir
-- SEKSIK Laurent, Le jour de guerre est arrivé
-- TURCKHEIM, Emilie (de), Fanny à la folie
+- ALTAN Ahmet, Cette année-là
+- BONGRAND Caroline, La folie nous guette, mon amour
+- GARCONNAT Espérance, Pas d'ici
+- HAMROUNE Zadig, La nuit barbare
+- HEIN Christophe, Désarrois
+- LESPADE Elise Paradisi, Gloria
+- MARSANTES Emma, N'efface pas mes cercles
+- MARTINS Geovani Via, Apia
+- PEI YIN Emma, Quand s'éveillent les montagnes
+- PIETRANTONIO Donatella Borgo, Sud
+- REZA Yasmina, Nos divertissements sont terminés
+- RICO Lucie, Mais que fait ce sang sur le pull de
+Jennifer,   ?
+- SEE Lisa, Le cercle de Lady Tan (poche)
+- STEFANSSON Jon Kalman, La tristesse des anges (poche)
+- TUNSTRÖM Göran, L'oratorio de Noël (poche)
 
 ## ROMANS POLICIERS
 
-- BUCK Vera, Un sombre été
-- CONNELLY Michael, L'arbre de fer
-- FEREY Caryl, Lakota
-- IGLESIAS Gabino La, Maison des eaux et de la pluie
+- ADENIS Noémie, Le jardín des anatomistes
+- CHATTAM Maxime, Morsures
+- ELLORY R.J. Les, Invisibles
+- GIEBEL Karine, Dans la terre froide
+- PAVICIC Jurica, Allumettes
+- QIU Xiaolong, Le fantôme de Mao
+- THILLIEZ Franck, La route du diable
 
 ## BIOGRAPHIES
 
-- DAUTRICHE Laure, Mozart, vérités et légendes
-- MELOIS Clémentine, Alors c'est bien (poche)
-- WAJS Rita, Les enfants de Mogador
-
-## POESIE / BD
-
-- ABEL François /DAMM Charly La, Moselle déracinée (bande dessinée)
-- GLATT Gérard, A l'horizon du paisible
-- HOMERE L'Iliade, (poche), morceaux choisis
+- BADINTER Elisabeth, L'Incomparable
+- NAY Catherine, Ce pays dont le prince est un enfant
+- THUILLIER Jean, La vie passionnée de Semmelweis
+> ESSAIS /RECITS /, BD
+- ADLER Laure, Presque juive
+- FERRY Luc, Ne vous mariez jamais! Vraiment?
+- GENDRY-KIM Keum Suk, Les chaussures blanches
+- GHOUSSOUB Sabyl, Beyrouth ne meurt jamais
+- LILTI Antoine, La promesse des Lumières
+- TOLLET Anne-Isabelle, Corée du Nord,
+,  Marathon en pays interdit
+- VAN REETH Adèle, La vie ordinaire (poche)
